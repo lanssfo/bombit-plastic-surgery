@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./responsive.css">
+  <script src="./image-slot.js"></script>
+  <script src="./consult-modal.js"></script>
+  <style>
+    body { margin:0; background:#ffffff; font-family:'Gothic A1',sans-serif; color:#1b2b24; }
+    a { color:inherit; text-decoration:none; }
+  </style>
+</helmet>
+
+<div data-app="bombit" style="width:100%;max-width:1440px;margin:0 auto;background:#ffffff;font-family:'Gothic A1',sans-serif;">
+
+  <!-- nav -->
+  <div class="bv-nav" style="display:flex;align-items:center;justify-content:space-between;padding:20px 56px;background:#ffffff;border-bottom:1px solid rgba(27,43,36,0.08);position:sticky;top:0;z-index:50;">
+    <a href="봄빛 성형외과 홈.dc.html" style="display:flex;align-items:center;gap:9px;white-space:nowrap;flex-shrink:0;">
+      <div style="width:28px;height:28px;border-radius:50%;background:#16382b;display:flex;align-items:center;justify-content:center;"><div style="width:10px;height:10px;border-radius:50%;background:#bfe0cf;"></div></div>
+      <span style="font-size:21px;font-weight:700;color:#16382b;letter-spacing:-0.02em;">봄빛<span style="color:#1f7a52;">성형외과</span></span>
+    </a>
+    <div class="bv-nav-links" style="display:flex;align-items:center;gap:22px;font-size:15px;font-weight:500;color:#4a5551;white-space:nowrap;flex-shrink:0;margin:0 28px;">
+      <a href="봄빛 성형외과 병원소개.dc.html">병원소개</a><a href="봄빛 성형외과 시술안내.dc.html">시술안내</a><a href="봄빛 성형외과 의료진.dc.html">의료진</a><a href="봄빛 성형외과 비포애프터.dc.html">비포&amp;애프터</a><a href="봄빛 성형외과 오시는길.dc.html" style="color:#1f7a52;font-weight:600;">오시는길</a>
+    </div>
+    <div class="bv-nav-cta" style="display:flex;align-items:center;gap:14px;flex-shrink:0;margin-left:20px;">
+      <div class="bv-consult-btn" data-consult style="background:#1f7a52;color:#fff;font-size:14px;font-weight:600;padding:10px 20px;border-radius:6px;cursor:pointer;white-space:nowrap;">상담 예약</div>
+    </div>
+  </div>
+
+  <!-- header -->
+  <div class="bv-header-wrap" style="padding:72px 56px 48px;">
+    <div style="font-size:14px;color:#8a938e;margin-bottom:28px;"><a href="봄빛 성형외과 홈.dc.html" style="color:#8a938e;">홈</a> &nbsp;·&nbsp; 오시는길</div>
+    <div class="bv-page-header" style="display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;">
+      <h1 style="font-size:46px;line-height:1.35;font-weight:700;color:#16382b;margin:0;letter-spacing:-0.03em;">강남역 5번 출구,<br>걸어서 3분입니다</h1>
+      <p style="font-size:17px;line-height:1.95;color:#55605b;margin:0 0 8px 0;">봄빛타워 5·6층에 있습니다. 처음 오시는 길이 헷갈리시면 전화 주세요. 도착하실 위치를 안내해 드립니다.</p>
+    </div>
+  </div>
+
+  <!-- map + info -->
+  <div class="bv-map-section" style="padding:0 56px;">
+    <div class="bv-map-grid" style="display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:stretch;">
+      <div class="bv-map-iframe" style="min-width:0;border-radius:4px;overflow:hidden;border:1px solid rgba(27,43,36,0.1);min-height:500px;">
+        <iframe title="봄빛성형외과 위치" src="https://www.google.com/maps?q=%EA%B0%95%EB%82%A8%EC%97%AD&output=embed" style="width:100%;height:100%;min-height:500px;border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div style="background:#16382b;border-radius:4px;padding:44px 40px;display:flex;flex-direction:column;color:#fff;">
+        <h2 style="font-size:26px;font-weight:700;color:#fff;margin:0 0 30px 0;letter-spacing:-0.02em;">봄빛성형외과</h2>
+        <div style="display:flex;flex-direction:column;gap:22px;">
+          <div>
+            <div style="font-size:13px;color:#7fb79b;margin-bottom:6px;font-weight:600;">주소</div>
+            <div style="font-size:16px;line-height:1.7;">서울시 강남구 봄빛로 18<br>봄빛타워 5·6층</div>
+          </div>
+          <div style="height:1px;background:rgba(255,255,255,0.15);"></div>
+          <div>
+            <div style="font-size:13px;color:#7fb79b;margin-bottom:6px;font-weight:600;">전화</div>
+            <div style="font-size:16px;line-height:1.7;"><a href="tel:0215880000" style="color:#fff;">02-1588-0000</a></div>
+          </div>
+          <div style="height:1px;background:rgba(255,255,255,0.15);"></div>
+          <div>
+            <div style="font-size:13px;color:#7fb79b;margin-bottom:6px;font-weight:600;">진료시간</div>
+            <div style="font-size:15px;line-height:1.9;">평일 10:00 – 19:00<br>토요일 10:00 – 16:00<br><span style="color:rgba(255,255,255,0.55);">점심 13:00–14:00 · 일·공휴일 휴진</span></div>
+          </div>
+        </div>
+        <div style="margin-top:auto;padding-top:32px;">
+          <div data-consult style="background:#fff;color:#16382b;font-size:16px;font-weight:600;padding:14px;border-radius:6px;text-align:center;cursor:pointer;">온라인 상담 예약</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- transport -->
+  <div class="bv-transport-section" style="padding:80px 56px 96px;">
+    <h2 style="font-size:28px;font-weight:700;color:#16382b;margin:0 0 12px 0;letter-spacing:-0.02em;">찾아오시는 방법</h2>
+    <div class="bv-transport-row" style="display:flex;gap:32px;padding:30px 4px;border-top:1px solid rgba(27,43,36,0.12);align-items:baseline;">
+      <span class="bv-transport-label" style="font-size:20px;font-weight:700;color:#16382b;flex:0 0 140px;">지하철</span>
+      <p style="margin:0;font-size:16px;line-height:1.8;color:#4a5551;flex:1;">2호선·신분당선 <b style="color:#16382b;">강남역 5번 출구</b>에서 강남대로를 따라 도보 3분. 봄빛타워 건물 5층으로 올라오시면 됩니다.</p>
+    </div>
+    <div class="bv-transport-row" style="display:flex;gap:32px;padding:30px 4px;border-top:1px solid rgba(27,43,36,0.12);align-items:baseline;">
+      <span class="bv-transport-label" style="font-size:20px;font-weight:700;color:#16382b;flex:0 0 140px;">버스</span>
+      <p style="margin:0;font-size:16px;line-height:1.8;color:#4a5551;flex:1;"><b style="color:#16382b;">강남역·봄빛로 정류장</b> 하차. 간선 140·400, 지선 4412, 광역 9401번이 정차합니다.</p>
+    </div>
+    <div class="bv-transport-row" style="display:flex;gap:32px;padding:30px 4px;border-top:1px solid rgba(27,43,36,0.12);border-bottom:1px solid rgba(27,43,36,0.12);align-items:baseline;">
+      <span class="bv-transport-label" style="font-size:20px;font-weight:700;color:#16382b;flex:0 0 140px;">자가용</span>
+      <p style="margin:0;font-size:16px;line-height:1.8;color:#4a5551;flex:1;">봄빛타워 <b style="color:#16382b;">지하 주차장</b>을 이용하세요. 내원 고객은 2시간 무료이며, 주차 공간이 부족할 경우 인근 공영주차장을 안내해 드립니다.</p>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <div class="bv-footer" style="padding:44px 56px;background:#122c22;">
+    <div class="bv-footer-inner" style="display:flex;justify-content:space-between;align-items:flex-start;gap:40px;">
+      <div>
+        <div style="font-size:18px;font-weight:700;color:#fff;margin-bottom:12px;">봄빛성형외과의원</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">서울시 강남구 봄빛로 18 봄빛타워 5·6층<br>대표전화 02-1588-0000 · 대표원장 김봄빛</div>
+      </div>
+      <div class="bv-footer-right" style="font-size:12px;color:rgba(255,255,255,0.4);text-align:right;line-height:1.8;">본 홈페이지의 시술 정보는 의료광고 심의 대상이며,<br>개인에 따라 결과·부작용이 다를 수 있습니다.<br>© 2026 봄빛성형외과</div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const run = () => {
+      const app = document.querySelector('[data-app="bombit"]');
+      if (!app) return;
+      const ease = 'opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1)';
+      const kids = Array.from(app.children);
+      kids.forEach((el, i) => {
+        if (i === 0) return;
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(26px)';
+        el.style.transition = ease;
+        el.style.willChange = 'opacity, transform';
+      });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.style.opacity = '1';
+            e.target.style.transform = 'none';
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      kids.forEach((el, i) => { if (i > 0) io.observe(el); });
+
+      app.querySelectorAll('[style*="cursor:pointer"]').forEach((el) => {
+        el.style.transition = (el.style.transition ? el.style.transition + ', ' : '') + 'transform .2s ease, filter .2s ease';
+        el.addEventListener('mouseenter', () => { el.style.transform = 'translateY(-2px)'; el.style.filter = 'brightness(.94)'; });
+        el.addEventListener('mouseleave', () => { el.style.transform = ''; el.style.filter = ''; });
+      });
+    };
+    if (document.readyState !== 'loading') requestAnimationFrame(run);
+    else document.addEventListener('DOMContentLoaded', run);
+  }
+}
+</script>
+</body>
+</html>

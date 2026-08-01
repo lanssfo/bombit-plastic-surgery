@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./responsive.css">
+  <script src="./image-slot.js"></script>
+  <script src="./consult-modal.js"></script>
+  <style>
+    body { margin:0; background:#ffffff; font-family:'Gothic A1',sans-serif; color:#1b2b24; }
+    a { color:inherit; text-decoration:none; }
+  </style>
+</helmet>
+
+<div data-app="bombit" style="width:100%;max-width:1440px;margin:0 auto;background:#ffffff;font-family:'Gothic A1',sans-serif;">
+
+  <!-- nav -->
+  <div class="bv-nav" style="display:flex;align-items:center;justify-content:space-between;padding:20px 56px;background:#ffffff;border-bottom:1px solid rgba(27,43,36,0.08);position:sticky;top:0;z-index:50;">
+    <a href="봄빛 성형외과 홈.dc.html" style="display:flex;align-items:center;gap:9px;white-space:nowrap;flex-shrink:0;">
+      <div style="width:28px;height:28px;border-radius:50%;background:#16382b;display:flex;align-items:center;justify-content:center;"><div style="width:10px;height:10px;border-radius:50%;background:#bfe0cf;"></div></div>
+      <span style="font-size:21px;font-weight:700;color:#16382b;letter-spacing:-0.02em;">봄빛<span style="color:#1f7a52;">성형외과</span></span>
+    </a>
+    <div class="bv-nav-links" style="display:flex;align-items:center;gap:22px;font-size:15px;font-weight:500;color:#4a5551;white-space:nowrap;flex-shrink:0;margin:0 28px;">
+      <a href="봄빛 성형외과 병원소개.dc.html" style="color:#1f7a52;font-weight:600;">병원소개</a><a href="봄빛 성형외과 시술안내.dc.html">시술안내</a><a href="봄빛 성형외과 의료진.dc.html">의료진</a><a href="봄빛 성형외과 비포애프터.dc.html">비포&amp;애프터</a><a href="봄빛 성형외과 오시는길.dc.html">오시는길</a>
+    </div>
+    <div class="bv-nav-cta" style="display:flex;align-items:center;gap:14px;flex-shrink:0;margin-left:20px;">
+      <div class="bv-consult-btn" data-consult style="background:#1f7a52;color:#fff;font-size:14px;font-weight:600;padding:10px 20px;border-radius:6px;cursor:pointer;white-space:nowrap;">상담 예약</div>
+    </div>
+  </div>
+
+  <!-- header -->
+  <div class="bv-header-wrap" style="padding:72px 56px 56px;">
+    <div style="font-size:14px;color:#8a938e;margin-bottom:28px;"><a href="봄빛 성형외과 홈.dc.html" style="color:#8a938e;">홈</a> &nbsp;·&nbsp; 병원소개</div>
+    <div class="bv-page-header" style="display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;">
+      <h1 style="font-size:46px;line-height:1.35;font-weight:700;color:#16382b;margin:0;letter-spacing:-0.03em;">18년째, 같은 자리에서<br>같은 원칙으로 진료합니다</h1>
+      <p style="font-size:17px;line-height:1.95;color:#55605b;margin:0 0 8px 0;">2008년 강남에 문을 연 이후, 봄빛은 화려한 변화보다 오래 봐도 편안한 결과를<br>목표로 해왔습니다. 지금도 같은 원장이, 같은 마음으로 진료실을 지킵니다.</p>
+    </div>
+  </div>
+
+  <!-- full-bleed image -->
+  <div style="margin:0 56px;height:420px;position:relative;border-radius:4px;overflow:hidden;background:#efe9df;">
+    <image-slot id="about-wide" shape="rect" placeholder="병원 전경 / 인테리어 이미지 (가로)"></image-slot>
+  </div>
+
+  <!-- philosophy -->
+  <div class="bv-philosophy-grid" style="display:grid;grid-template-columns:1.2fr 1fr;gap:64px;padding:96px 56px;align-items:center;">
+    <div>
+      <div style="font-size:15px;font-weight:600;color:#1f7a52;margin-bottom:24px;">진료 철학</div>
+      <h2 style="font-size:36px;line-height:1.45;font-weight:700;color:#16382b;margin:0 0 28px 0;letter-spacing:-0.02em;">'예뻐지는 것'보다<br>'어색하지 않은 것'을<br>더 오래 고민합니다</h2>
+      <p style="font-size:17px;line-height:1.95;color:#55605b;margin:0 0 20px 0;max-width:520px;">얼굴은 눈, 코 하나만 바뀌어도 전체 인상이 달라집니다. 그래서 봄빛은 한 부위를 보기 전에 얼굴 전체의 비율과 표정을 먼저 봅니다.</p>
+      <p style="font-size:17px;line-height:1.95;color:#55605b;margin:0;max-width:520px;">유행하는 라인을 그대로 옮기지 않습니다. 지금의 골격과 피부, 생활 습관까지 듣고 나서, 회복과 유지가 편한 선을 함께 정합니다.</p>
+    </div>
+    <div style="min-width:0;position:relative;height:480px;border-radius:4px;overflow:hidden;background:#efe9df;">
+      <image-slot id="about-portrait" shape="rect" placeholder="원장 진료 / 상담 이미지 (세로)"></image-slot>
+    </div>
+  </div>
+
+  <!-- how we work -->
+  <div class="bv-work-section" style="background:#efe9df;padding:88px 56px;">
+    <h2 style="font-size:32px;font-weight:700;color:#16382b;margin:0 0 48px 0;letter-spacing:-0.02em;">봄빛이 일하는 방식</h2>
+    <div class="bv-work-item" style="display:flex;gap:36px;padding:34px 4px;border-top:1px solid rgba(27,43,36,0.15);align-items:baseline;">
+      <span class="bv-work-title" style="font-size:22px;font-weight:700;color:#1f7a52;flex:0 0 300px;letter-spacing:-0.02em;">전문의가 끝까지 봅니다</span>
+      <p style="margin:0;font-size:16px;line-height:1.85;color:#4a5551;flex:1;">상담·수술·실밥 제거·경과 확인을 전공의나 상담실장이 아닌 담당 전문의가 직접 합니다. 결과에 대한 책임 소재를 흐리지 않기 위한 원칙입니다.</p>
+    </div>
+    <div class="bv-work-item" style="display:flex;gap:36px;padding:34px 4px;border-top:1px solid rgba(27,43,36,0.15);align-items:baseline;">
+      <span class="bv-work-title" style="font-size:22px;font-weight:700;color:#1f7a52;flex:0 0 300px;letter-spacing:-0.02em;">안전을 먼저 확인합니다</span>
+      <p style="margin:0;font-size:16px;line-height:1.85;color:#4a5551;flex:1;">마취통증의학과 전문의가 상주하며, 수술 전 혈액·심전도 검사와 응급 대응 체계를 갖춰 진행합니다. 무리하다고 판단되면 수술을 미루거나 권하지 않습니다.</p>
+    </div>
+    <div class="bv-work-item" style="display:flex;gap:36px;padding:34px 4px;border-top:1px solid rgba(27,43,36,0.15);border-bottom:1px solid rgba(27,43,36,0.15);align-items:baseline;">
+      <span class="bv-work-title" style="font-size:22px;font-weight:700;color:#1f7a52;flex:0 0 300px;letter-spacing:-0.02em;">과하게 권하지 않습니다</span>
+      <p style="margin:0;font-size:16px;line-height:1.85;color:#4a5551;flex:1;">필요 없는 시술은 필요 없다고 말합니다. 지금 안 해도 되는 이유를 먼저 설명하고, 결정은 충분히 생각하신 뒤에 하시도록 합니다.</p>
+    </div>
+  </div>
+
+  <!-- history -->
+  <div class="bv-history-section" style="padding:96px 56px;">
+    <div class="bv-history-grid" style="display:grid;grid-template-columns:0.7fr 1.3fr;gap:56px;">
+      <h2 style="font-size:32px;line-height:1.35;font-weight:700;color:#16382b;margin:0;letter-spacing:-0.02em;">봄빛이<br>걸어온 길</h2>
+      <div>
+        <div style="display:flex;gap:32px;padding:24px 0;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:19px;font-weight:700;color:#1f7a52;min-width:64px;">2026</span><div><div style="font-size:17px;font-weight:600;color:#16382b;margin-bottom:4px;">봄빛타워 확장 이전</div><div style="font-size:15px;color:#8a938e;">수술 센터를 5·6층으로 확장하고 회복실을 별도로 마련</div></div></div>
+        <div style="display:flex;gap:32px;padding:24px 0;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:19px;font-weight:700;color:#1f7a52;min-width:64px;">2019</span><div><div style="font-size:17px;font-weight:600;color:#16382b;margin-bottom:4px;">전문의 6인 진료 체계</div><div style="font-size:15px;color:#8a938e;">눈·코·안면윤곽·가슴 분야별 전담 전문의 진료로 전환</div></div></div>
+        <div style="display:flex;gap:32px;padding:24px 0;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:19px;font-weight:700;color:#1f7a52;min-width:64px;">2013</span><div><div style="font-size:17px;font-weight:600;color:#16382b;margin-bottom:4px;">마취통증의학과 협진 상주</div><div style="font-size:15px;color:#8a938e;">수술 안전 관리 체계와 응급 대응 프로토콜 도입</div></div></div>
+        <div style="display:flex;gap:32px;padding:24px 0;border-top:1px solid rgba(27,43,36,0.12);border-bottom:1px solid rgba(27,43,36,0.12);"><span style="font-size:19px;font-weight:700;color:#1f7a52;min-width:64px;">2008</span><div><div style="font-size:17px;font-weight:600;color:#16382b;margin-bottom:4px;">봄빛성형외과 개원</div><div style="font-size:15px;color:#8a938e;">강남역 인근에서 첫 진료를 시작</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="bv-cta" style="margin:0 56px 96px;background:#16382b;border-radius:4px;padding:64px;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;">
+    <div>
+      <h2 style="font-size:30px;font-weight:700;color:#fff;margin:0 0 12px 0;letter-spacing:-0.02em;">궁금한 점은 편하게 물어보세요</h2>
+      <p style="font-size:16px;color:rgba(255,255,255,0.72);margin:0;">상담은 무료이며, 수술을 권하지 않는 상담도 상담입니다.</p>
+    </div>
+    <div class="bv-cta-btns" style="display:flex;gap:12px;align-items:center;flex-shrink:0;">
+      <div data-consult style="background:#fff;color:#16382b;font-size:16px;font-weight:600;padding:15px 30px;border-radius:6px;cursor:pointer;">온라인 상담 예약</div>
+      <a href="tel:0215880000" style="border:1px solid rgba(255,255,255,0.4);color:#fff;font-size:16px;font-weight:600;padding:15px 28px;border-radius:6px;cursor:pointer;display:block;">02-1588-0000</a>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <div class="bv-footer" style="padding:44px 56px;background:#122c22;">
+    <div class="bv-footer-inner" style="display:flex;justify-content:space-between;align-items:flex-start;gap:40px;">
+      <div>
+        <div style="font-size:18px;font-weight:700;color:#fff;margin-bottom:12px;">봄빛성형외과의원</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">서울시 강남구 봄빛로 18 봄빛타워 5·6층<br>대표전화 02-1588-0000 · 대표원장 김봄빛</div>
+      </div>
+      <div class="bv-footer-right" style="font-size:12px;color:rgba(255,255,255,0.4);text-align:right;line-height:1.8;">본 홈페이지의 시술 정보는 의료광고 심의 대상이며,<br>개인에 따라 결과·부작용이 다를 수 있습니다.<br>© 2026 봄빛성형외과</div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const run = () => {
+      const app = document.querySelector('[data-app="bombit"]');
+      if (!app) return;
+      const ease = 'opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1)';
+      const kids = Array.from(app.children);
+      kids.forEach((el, i) => {
+        if (i === 0) return;
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(26px)';
+        el.style.transition = ease;
+        el.style.willChange = 'opacity, transform';
+      });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.style.opacity = '1';
+            e.target.style.transform = 'none';
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      kids.forEach((el, i) => { if (i > 0) io.observe(el); });
+
+      app.querySelectorAll('[style*="cursor:pointer"]').forEach((el) => {
+        el.style.transition = (el.style.transition ? el.style.transition + ', ' : '') + 'transform .2s ease, filter .2s ease';
+        el.addEventListener('mouseenter', () => { el.style.transform = 'translateY(-2px)'; el.style.filter = 'brightness(.94)'; });
+        el.addEventListener('mouseleave', () => { el.style.transform = ''; el.style.filter = ''; });
+      });
+      app.querySelectorAll('a[style*="border-top:1px solid rgba(27,43,36,0.12)"]').forEach((el) => {
+        el.style.transition = 'background .25s ease, padding .25s ease';
+        el.addEventListener('mouseenter', () => { el.style.background = 'rgba(31,122,82,0.05)'; el.style.paddingLeft = '16px'; el.style.paddingRight = '16px'; });
+        el.addEventListener('mouseleave', () => { el.style.background = ''; el.style.paddingLeft = '4px'; el.style.paddingRight = '4px'; });
+      });
+    };
+    if (document.readyState !== 'loading') requestAnimationFrame(run);
+    else document.addEventListener('DOMContentLoaded', run);
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./responsive.css">
+  <script src="./image-slot.js"></script>
+  <script src="./consult-modal.js"></script>
+  <style>
+    body { margin:0; background:#ffffff; font-family:'Gothic A1',sans-serif; color:#1b2b24; }
+    a { color:inherit; text-decoration:none; }
+  </style>
+</helmet>
+
+<div data-app="bombit" style="width:100%;max-width:1440px;margin:0 auto;background:#ffffff;font-family:'Gothic A1',sans-serif;">
+
+  <!-- nav -->
+  <div class="bv-nav" style="display:flex;align-items:center;justify-content:space-between;padding:20px 56px;background:#ffffff;border-bottom:1px solid rgba(27,43,36,0.08);position:sticky;top:0;z-index:50;">
+    <a href="봄빛 성형외과 홈.dc.html" style="display:flex;align-items:center;gap:9px;white-space:nowrap;flex-shrink:0;">
+      <div style="width:28px;height:28px;border-radius:50%;background:#16382b;display:flex;align-items:center;justify-content:center;"><div style="width:10px;height:10px;border-radius:50%;background:#bfe0cf;"></div></div>
+      <span style="font-size:21px;font-weight:700;color:#16382b;letter-spacing:-0.02em;">봄빛<span style="color:#1f7a52;">성형외과</span></span>
+    </a>
+    <div class="bv-nav-links" style="display:flex;align-items:center;gap:22px;font-size:15px;font-weight:500;color:#4a5551;white-space:nowrap;flex-shrink:0;margin:0 28px;">
+      <a href="봄빛 성형외과 병원소개.dc.html">병원소개</a><a href="봄빛 성형외과 시술안내.dc.html" style="color:#1f7a52;font-weight:600;">시술안내</a><a href="봄빛 성형외과 의료진.dc.html">의료진</a><a href="봄빛 성형외과 비포애프터.dc.html">비포&amp;애프터</a><a href="봄빛 성형외과 오시는길.dc.html">오시는길</a>
+    </div>
+    <div class="bv-nav-cta" style="display:flex;align-items:center;gap:14px;flex-shrink:0;margin-left:20px;">
+      <div class="bv-consult-btn" data-consult style="background:#1f7a52;color:#fff;font-size:14px;font-weight:600;padding:10px 20px;border-radius:6px;cursor:pointer;white-space:nowrap;">상담 예약</div>
+    </div>
+  </div>
+
+  <!-- header -->
+  <div class="bv-header-wrap" style="padding:72px 56px 40px;">
+    <div style="font-size:14px;color:#8a938e;margin-bottom:28px;"><a href="봄빛 성형외과 홈.dc.html" style="color:#8a938e;">홈</a> &nbsp;·&nbsp; 시술안내</div>
+    <div class="bv-page-header" style="display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;">
+      <h1 style="min-width:0;font-size:46px;line-height:1.35;font-weight:700;color:#16382b;margin:0;letter-spacing:-0.03em;">네 가지 분야,<br>담당 전문의가 나뉩니다</h1>
+      <p style="min-width:0;font-size:17px;line-height:1.95;color:#55605b;margin:0 0 8px 0;">봄빛은 눈·코·안면윤곽·가슴을 각 분야를 오래 봐온 전문의가 나눠 진료합니다. 아래에서 관심 있는 분야를 눌러 자세히 확인하세요.</p>
+    </div>
+  </div>
+
+  <!-- quick index -->
+  <div class="bv-quick-index" style="padding:8px 56px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+    <a href="#eye" style="display:flex;flex-direction:column;gap:6px;padding:22px 24px;background:#efe9df;border-radius:4px;cursor:pointer;"><span style="font-size:20px;font-weight:700;color:#16382b;">눈 성형</span><span style="font-size:14px;color:#8a938e;">담당 김봄빛·최유진</span></a>
+    <a href="#nose" style="display:flex;flex-direction:column;gap:6px;padding:22px 24px;background:#efe9df;border-radius:4px;cursor:pointer;"><span style="font-size:20px;font-weight:700;color:#16382b;">코 성형</span><span style="font-size:14px;color:#8a938e;">담당 이서연</span></a>
+    <a href="#face" style="display:flex;flex-direction:column;gap:6px;padding:22px 24px;background:#efe9df;border-radius:4px;cursor:pointer;"><span style="font-size:20px;font-weight:700;color:#16382b;">안면 윤곽</span><span style="font-size:14px;color:#8a938e;">담당 박지훈</span></a>
+    <a href="#breast" style="display:flex;flex-direction:column;gap:6px;padding:22px 24px;background:#efe9df;border-radius:4px;cursor:pointer;"><span style="font-size:20px;font-weight:700;color:#16382b;">가슴 성형</span><span style="font-size:14px;color:#8a938e;">담당 정하늘</span></a>
+  </div>
+
+  <!-- 눈 -->
+  <div id="eye" class="bv-proc-section" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:64px 56px;align-items:center;">
+    <div style="min-width:0;">
+      <div style="font-size:15px;font-weight:600;color:#1f7a52;margin-bottom:14px;">눈 성형</div>
+      <h2 style="font-size:34px;font-weight:700;color:#16382b;margin:0 0 20px 0;letter-spacing:-0.02em;">뜨는 라인이 아니라,<br>어울리는 라인을 찾습니다</h2>
+      <p style="font-size:16px;line-height:1.9;color:#55605b;margin:0 0 28px 0;max-width:520px;">눈매의 형태, 눈꺼풀 두께, 웃을 때 생기는 주름까지 보고 라인을 정합니다. 무리한 트임보다 티 나지 않는 자연스러움을 우선합니다.</p>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">자연유착 쌍꺼풀</span><span style="font-size:15px;color:#8a938e;">매몰·절개 / 회복 3–7일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">앞트임 · 뒤트임</span><span style="font-size:15px;color:#8a938e;">라인 확장 / 회복 5–10일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">눈매교정</span><span style="font-size:15px;color:#8a938e;">눈뜨는 힘 보강 / 회복 7–14일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);border-bottom:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">눈 재수술</span><span style="font-size:15px;color:#8a938e;">개인별 상담 후 결정</span></div>
+      </div>
+    </div>
+    <div class="bv-proc-img" style="min-width:0;position:relative;height:440px;border-radius:4px;overflow:hidden;background:#efe9df;">
+      <image-slot id="proc-eye" shape="rect" placeholder="눈 성형 이미지"></image-slot>
+    </div>
+  </div>
+
+  <!-- 코 -->
+  <div id="nose" class="bv-proc-section" style="background:#efe9df;display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:64px 56px;align-items:center;">
+    <div class="bv-proc-img" style="min-width:0;position:relative;height:440px;border-radius:4px;overflow:hidden;background:#e2dccf;">
+      <image-slot id="proc-nose" shape="rect" placeholder="코 성형 이미지"></image-slot>
+    </div>
+    <div style="min-width:0;">
+      <div style="font-size:15px;font-weight:600;color:#1f7a52;margin-bottom:14px;">코 성형</div>
+      <h2 style="font-size:34px;font-weight:700;color:#16382b;margin:0 0 20px 0;letter-spacing:-0.02em;">정면·측면·시간까지<br>같이 봅니다</h2>
+      <p style="font-size:16px;line-height:1.9;color:#55605b;margin:0 0 28px 0;max-width:520px;">한 각도만 보고 높이를 올리면 시간이 지나 어색해지기 쉽습니다. 피부 두께와 골격에 맞는 재료와 높이를 함께 정합니다.</p>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">콧대 성형</span><span style="font-size:15px;color:#8a938e;">보형물·자가조직 / 회복 7–10일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">코끝 성형</span><span style="font-size:15px;color:#8a938e;">자가연골 / 회복 7–14일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">복코·휜코 교정</span><span style="font-size:15px;color:#8a938e;">구조 교정 / 회복 10–14일</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);border-bottom:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">코 재수술</span><span style="font-size:15px;color:#8a938e;">개인별 상담 후 결정</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 안면윤곽 -->
+  <div id="face" class="bv-proc-section" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:64px 56px;align-items:center;">
+    <div style="min-width:0;">
+      <div style="font-size:15px;font-weight:600;color:#1f7a52;margin-bottom:14px;">안면 윤곽</div>
+      <h2 style="font-size:34px;font-weight:700;color:#16382b;margin:0 0 20px 0;letter-spacing:-0.02em;">깎는 양보다<br>남기는 균형을 봅니다</h2>
+      <p style="font-size:16px;line-height:1.9;color:#55605b;margin:0 0 28px 0;max-width:520px;">전신마취가 필요한 수술인 만큼 안전이 먼저입니다. 3D CT로 골격을 확인하고, 마취통증의학과 전문의가 상주해 진행합니다.</p>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">광대 축소</span><span style="font-size:15px;color:#8a938e;">전신마취 / 회복 2–4주</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">사각턱 축소</span><span style="font-size:15px;color:#8a938e;">전신마취 / 회복 2–4주</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">앞턱 성형</span><span style="font-size:15px;color:#8a938e;">절골·삭제 / 회복 2–3주</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.12);border-bottom:1px solid rgba(27,43,36,0.12);"><span style="font-size:16px;font-weight:600;color:#16382b;">양악</span><span style="font-size:15px;color:#8a938e;">협진 후 진행</span></div>
+      </div>
+    </div>
+    <div class="bv-proc-img" style="min-width:0;position:relative;height:440px;border-radius:4px;overflow:hidden;background:#efe9df;">
+      <image-slot id="proc-face" shape="rect" placeholder="안면 윤곽 이미지"></image-slot>
+    </div>
+  </div>
+
+  <!-- 가슴 -->
+  <div id="breast" class="bv-proc-section" style="background:#efe9df;display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:64px 56px;align-items:center;">
+    <div class="bv-proc-img" style="min-width:0;position:relative;height:440px;border-radius:4px;overflow:hidden;background:#e2dccf;">
+      <image-slot id="proc-breast" shape="rect" placeholder="가슴 성형 이미지"></image-slot>
+    </div>
+    <div style="min-width:0;">
+      <div style="font-size:15px;font-weight:600;color:#1f7a52;margin-bottom:14px;">가슴 성형</div>
+      <h2 style="font-size:34px;font-weight:700;color:#16382b;margin:0 0 20px 0;letter-spacing:-0.02em;">크기보다<br>촉감과 자연스러움</h2>
+      <p style="font-size:16px;line-height:1.9;color:#55605b;margin:0 0 28px 0;max-width:520px;">체형에 맞지 않는 보형물은 권하지 않습니다. 가슴 형태와 피부, 생활 습관을 듣고 재료와 방법을 정합니다.</p>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">보형물 가슴 확대</span><span style="font-size:15px;color:#8a938e;">전신마취 / 회복 2–4주</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">지방이식 가슴 성형</span><span style="font-size:15px;color:#8a938e;">자가지방 / 회복 1–2주</span></div>
+        <div style="display:flex;justify-content:space-between;padding:16px 2px;border-top:1px solid rgba(27,43,36,0.2);border-bottom:1px solid rgba(27,43,36,0.2);"><span style="font-size:16px;font-weight:600;color:#16382b;">가슴 재수술</span><span style="font-size:15px;color:#8a938e;">개인별 상담 후 결정</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- notice -->
+  <div class="bv-notice" style="margin:24px 56px 0;padding:24px 28px;background:#eef3f0;border-radius:4px;">
+    <p style="margin:0;font-size:14px;line-height:1.8;color:#4a5551;">※ 위 회복 기간은 일반적인 안내이며, 개인의 회복 속도·체질·수술 범위에 따라 달라질 수 있습니다. 모든 수술은 부작용과 합병증의 가능성이 있으며, 자세한 내용은 상담 시 안내해 드립니다.</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="bv-cta" style="margin:64px 56px 96px;background:#16382b;border-radius:4px;padding:64px;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;">
+    <div>
+      <h2 style="font-size:30px;font-weight:700;color:#fff;margin:0 0 12px 0;letter-spacing:-0.02em;">어떤 수술이 맞을지 함께 정해요</h2>
+      <p style="font-size:16px;color:rgba(255,255,255,0.72);margin:0;">상담 예약 시 관심 분야와 담당 원장을 지정하실 수 있습니다.</p>
+    </div>
+    <div class="bv-cta-btns" style="display:flex;gap:12px;align-items:center;flex-shrink:0;">
+      <div data-consult style="background:#fff;color:#16382b;font-size:16px;font-weight:600;padding:15px 30px;border-radius:6px;cursor:pointer;">온라인 상담 예약</div>
+      <a href="tel:0215880000" style="border:1px solid rgba(255,255,255,0.4);color:#fff;font-size:16px;font-weight:600;padding:15px 28px;border-radius:6px;cursor:pointer;display:block;">02-1588-0000</a>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <div class="bv-footer" style="padding:44px 56px;background:#122c22;">
+    <div class="bv-footer-inner" style="display:flex;justify-content:space-between;align-items:flex-start;gap:40px;">
+      <div>
+        <div style="font-size:18px;font-weight:700;color:#fff;margin-bottom:12px;">봄빛성형외과의원</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.8;">서울시 강남구 봄빛로 18 봄빛타워 5·6층<br>대표전화 02-1588-0000 · 대표원장 김봄빛</div>
+      </div>
+      <div class="bv-footer-right" style="font-size:12px;color:rgba(255,255,255,0.4);text-align:right;line-height:1.8;">본 홈페이지의 시술 정보는 의료광고 심의 대상이며,<br>개인에 따라 결과·부작용이 다를 수 있습니다.<br>© 2026 봄빛성형외과</div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const run = () => {
+      const app = document.querySelector('[data-app="bombit"]');
+      if (!app) return;
+      const ease = 'opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1)';
+      const kids = Array.from(app.children);
+      kids.forEach((el, i) => {
+        if (i === 0) return;
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(26px)';
+        el.style.transition = ease;
+        el.style.willChange = 'opacity, transform';
+      });
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.style.opacity = '1';
+            e.target.style.transform = 'none';
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+      kids.forEach((el, i) => { if (i > 0) io.observe(el); });
+
+      app.querySelectorAll('[style*="cursor:pointer"]').forEach((el) => {
+        el.style.transition = (el.style.transition ? el.style.transition + ', ' : '') + 'transform .2s ease, filter .2s ease';
+        el.addEventListener('mouseenter', () => { el.style.transform = 'translateY(-2px)'; el.style.filter = 'brightness(.96)'; });
+        el.addEventListener('mouseleave', () => { el.style.transform = ''; el.style.filter = ''; });
+      });
+    };
+    if (document.readyState !== 'loading') requestAnimationFrame(run);
+    else document.addEventListener('DOMContentLoaded', run);
+  }
+}
+</script>
+</body>
+</html>

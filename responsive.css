@@ -1,0 +1,286 @@
+/* 봄빛 성형외과 — Responsive CSS
+   Uses !important to intentionally override inline design-time styles.
+   Breakpoints: 900px (tablet collapse), 600px (mobile)
+*/
+
+html, body { overflow-x: hidden; }
+
+/* ── Mobile nav toggle ─────────────────────────────────────────── */
+.bv-nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 2px;
+  flex-shrink: 0;
+}
+.bv-nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #16382b;
+  border-radius: 2px;
+  transition: transform 0.28s ease, opacity 0.28s ease;
+}
+.bv-nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.bv-nav-toggle.open span:nth-child(2) { opacity: 0; }
+.bv-nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── Mobile nav drawer ─────────────────────────────────────────── */
+.bv-nav-drawer {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-bottom: 1px solid rgba(27,43,36,0.12);
+  padding: 4px 24px 20px;
+  z-index: 48;
+  box-shadow: 0 8px 24px rgba(22,56,43,0.1);
+}
+.bv-nav-drawer.open { display: block; }
+.bv-nav-drawer a {
+  display: block;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #4a5551;
+  border-bottom: 1px solid rgba(27,43,36,0.07);
+  text-decoration: none;
+  font-family: 'Gothic A1', sans-serif;
+}
+.bv-nav-drawer a:last-child { border-bottom: none; }
+.bv-nav-drawer .bv-drawer-consult {
+  margin-top: 16px;
+  background: #1f7a52;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  font-family: 'Gothic A1', sans-serif;
+}
+
+/* ═══════════════════════════════════════
+   TABLET  ≤ 900px
+═══════════════════════════════════════ */
+@media (max-width: 900px) {
+
+  /* Nav */
+  .bv-nav { padding: 16px 28px !important; }
+  .bv-nav-links { display: none !important; }
+  .bv-nav-toggle { display: flex !important; }
+
+  /* Page headers */
+  .bv-page-header {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* 2-col procedure sections */
+  .bv-proc-section {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+    padding: 56px 40px !important;
+  }
+  .bv-proc-img { height: 360px !important; }
+
+  /* Promise band */
+  .bv-promise-band {
+    grid-template-columns: 1fr !important;
+    margin-left: 40px !important;
+    margin-right: 40px !important;
+    padding: 56px 48px !important;
+  }
+
+  /* Doctor sections */
+  .bv-doc-section {
+    grid-template-columns: 1fr !important;
+    padding: 64px 40px !important;
+    gap: 32px !important;
+  }
+  .bv-doc-img { height: 360px !important; }
+
+  /* Philosophy grid (병원소개) */
+  .bv-philosophy-grid {
+    grid-template-columns: 1fr !important;
+    padding: 64px 40px !important;
+    gap: 32px !important;
+  }
+
+  /* History grid */
+  .bv-history-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  /* Map grid */
+  .bv-map-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Work items */
+  .bv-work-item {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .bv-work-title { flex: none !important; }
+}
+
+/* ═══════════════════════════════════════
+   MOBILE  ≤ 600px
+═══════════════════════════════════════ */
+@media (max-width: 600px) {
+
+  /* Nav */
+  .bv-nav { padding: 14px 20px !important; }
+
+  /* Hero */
+  .bv-hero-grid { grid-template-columns: 1fr !important; }
+  .bv-hero-text { padding: 52px 20px 36px !important; }
+  .bv-hero-text h1 { font-size: 36px !important; }
+  .bv-hero-img { min-height: 240px; }
+
+  /* Page headers */
+  .bv-page-header {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .bv-page-header h1 { font-size: 30px !important; }
+
+  /* Header wrapper padding */
+  .bv-header-wrap { padding: 48px 20px 32px !important; }
+
+  /* Quick index (4-col → 2-col) */
+  .bv-quick-index {
+    grid-template-columns: repeat(2, 1fr) !important;
+    padding: 8px 20px 32px !important;
+  }
+
+  /* Procedure sections */
+  .bv-proc-section {
+    grid-template-columns: 1fr !important;
+    padding: 48px 20px !important;
+    gap: 28px !important;
+  }
+  .bv-proc-img { height: 260px !important; }
+
+  /* Notice block */
+  .bv-notice { margin: 16px 20px 0 !important; }
+
+  /* Before/After 3-col → 1-col */
+  .bv-3col { grid-template-columns: 1fr !important; }
+  .bv-ba-section { padding: 40px 20px !important; }
+
+  /* Promise band */
+  .bv-promise-band {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+    padding: 48px 24px !important;
+    gap: 32px !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Practical info (3-col → 1-col) */
+  .bv-info-grid {
+    grid-template-columns: 1fr !important;
+    padding: 40px 20px 56px !important;
+    gap: 0 !important;
+  }
+  .bv-info-item {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    border-left: none !important;
+    padding-top: 20px !important;
+    margin-top: 20px !important;
+    border-top: 1px solid rgba(27,43,36,0.1) !important;
+  }
+  .bv-info-item:first-child {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    border-top: none !important;
+  }
+
+  /* Doctor sections */
+  .bv-doc-section {
+    grid-template-columns: 1fr !important;
+    padding: 48px 20px !important;
+    gap: 28px !important;
+  }
+  .bv-doc-img { height: 280px !important; }
+
+  /* Philosophy */
+  .bv-philosophy-grid {
+    grid-template-columns: 1fr !important;
+    padding: 56px 20px !important;
+    gap: 28px !important;
+  }
+
+  /* Work items */
+  .bv-work-section { padding: 56px 20px !important; }
+  .bv-work-item {
+    flex-direction: column !important;
+    gap: 8px !important;
+    padding: 20px 0 !important;
+  }
+  .bv-work-title { flex: none !important; font-size: 18px !important; }
+
+  /* History */
+  .bv-history-section { padding: 56px 20px !important; }
+  .bv-history-grid { grid-template-columns: 1fr !important; gap: 0 !important; }
+
+  /* Map */
+  .bv-map-section { padding: 0 20px !important; }
+  .bv-map-grid { grid-template-columns: 1fr !important; }
+  .bv-map-iframe { min-height: 300px !important; }
+
+  /* Transport */
+  .bv-transport-section { padding: 56px 20px 72px !important; }
+  .bv-transport-row { gap: 16px !important; padding: 22px 0 !important; }
+  .bv-transport-label { flex: 0 0 80px !important; font-size: 17px !important; }
+
+  /* CTA sections */
+  .bv-cta {
+    padding: 40px 24px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 24px !important;
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+  }
+  .bv-cta h2 { font-size: 22px !important; }
+  .bv-cta-btns {
+    flex-wrap: wrap !important;
+    width: 100% !important;
+    gap: 10px !important;
+  }
+  .bv-cta-btns > * {
+    flex: 1 !important;
+    min-width: 120px !important;
+    text-align: center !important;
+    padding: 13px 12px !important;
+  }
+
+  /* Footer */
+  .bv-footer { padding: 32px 20px !important; }
+  .bv-footer-inner {
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+  .bv-footer-right { text-align: left !important; }
+
+  /* Anesthesia note */
+  .bv-anesthesia {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+    padding: 28px 20px !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+}
